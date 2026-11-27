@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-crossover"
+version = "0.1.0"
+category = "app-environment"
+description = "CrossOver application compatibility bottle manager for SigmaOS"
