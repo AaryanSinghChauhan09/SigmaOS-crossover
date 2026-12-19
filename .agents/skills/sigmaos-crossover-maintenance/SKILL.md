@@ -1,6 +1,6 @@
 ---
 name: sigmaos-crossover-maintenance
-description: Maintain SigmaOS-crossover (system): CrossOver application compatibility bottle manager for SigmaOS
+description: "Maintain SigmaOS-crossover (system): CrossOver application compatibility bottle manager for SigmaOS"
 ---
 
 # SigmaOS-crossover Maintenance & Parity Skill
